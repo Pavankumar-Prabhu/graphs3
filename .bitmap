@@ -12,58 +12,34 @@
     "components/charts/bar-chart": {
         "name": "components/charts/bar-chart",
         "scope": "",
-        "version": "",
-        "defaultScope": "my-scope",
+        "version": "0.0.1",
+        "defaultScope": "remote-scope",
         "mainFile": "index.ts",
-        "rootDir": "my-scope/components/charts/bar-chart",
-        "config": {
-            "bitdev.react/react-env@5.0.4": {},
-            "teambit.envs/envs": {
-                "env": "bitdev.react/react-env"
-            }
-        }
+        "rootDir": "remote-scope/components/charts/bar-chart"
     },
     "components/charts/line-chart": {
         "name": "components/charts/line-chart",
         "scope": "",
-        "version": "",
-        "defaultScope": "my-scope",
+        "version": "0.0.1",
+        "defaultScope": "remote-scope",
         "mainFile": "index.ts",
-        "rootDir": "my-scope/components/charts/line-chart",
-        "config": {
-            "bitdev.react/react-env@5.0.4": {},
-            "teambit.envs/envs": {
-                "env": "bitdev.react/react-env"
-            }
-        }
+        "rootDir": "remote-scope/components/charts/line-chart"
     },
     "components/charts/pie-chart": {
         "name": "components/charts/pie-chart",
         "scope": "",
-        "version": "",
-        "defaultScope": "my-scope",
+        "version": "0.0.1",
+        "defaultScope": "remote-scope",
         "mainFile": "index.ts",
-        "rootDir": "my-scope/components/charts/pie-chart",
-        "config": {
-            "bitdev.react/react-env@5.0.4": {},
-            "teambit.envs/envs": {
-                "env": "bitdev.react/react-env"
-            }
-        }
+        "rootDir": "remote-scope/components/charts/pie-chart"
     },
     "components/charts/stacked-bar-chart": {
         "name": "components/charts/stacked-bar-chart",
         "scope": "",
-        "version": "",
-        "defaultScope": "my-scope",
+        "version": "0.0.1",
+        "defaultScope": "remote-scope",
         "mainFile": "index.ts",
-        "rootDir": "my-scope/components/charts/stacked-bar-chart",
-        "config": {
-            "bitdev.react/react-env@5.0.4": {},
-            "teambit.envs/envs": {
-                "env": "bitdev.react/react-env"
-            }
-        }
+        "rootDir": "remote-scope/components/charts/stacked-bar-chart"
     },
     "$schema-version": "17.0.0"
 }
